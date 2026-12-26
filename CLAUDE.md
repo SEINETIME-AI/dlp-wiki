@@ -1,8 +1,8 @@
 # dlp-wiki — NextDLP customer wiki (Docusaurus)
 
 Workspace rules and the task pipeline: `C:\dev\CLAUDE.md` (`dlp-flow`). Writing or changing pages,
-release notes included, goes through the skill `dlp-wiki-update` in this repo: it holds the writing
-rules, the terminology and the reader pass.
+release notes included, goes through the workspace skill `wiki-update`; its file `wikis/dlp-wiki.md`
+holds this wiki's writing rules, terminology and forbidden words.
 
 ## Commands
 
@@ -28,4 +28,4 @@ npm run typecheck
 ## Never on the wiki
 
 Measured performance, AI model or runtime names, third-party library names, internal file paths,
-anything about a customer. Details and the rest of the rules: `dlp-wiki-update`.
+anything about a customer. Details and the rest of the rules: `wiki-update`.
